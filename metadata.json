@@ -1,0 +1,6 @@
+{
+  "name": "PW Pulse — Live Poll Automation Studio",
+  "description": "Connects directly to your laptop browser via Playwright, Chrome DevTools Protocol, or Userscript to detect live class polls and submit accurate answers in minimum time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
